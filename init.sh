@@ -1,4 +1,4 @@
-year=2025
+year=2026
 dir=$year/$1
 
 if [ -d $dir ]; then
